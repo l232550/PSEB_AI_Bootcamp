@@ -1,0 +1,148 @@
+https://chat.deepseek.com/share/pwagn01f2544cbgr02
+https://chatgpt.com/share/6b2fed9d-8f24-83ee-8942-40f18aca71d6
+
+just in case:
+gpt:
+1.
+Want to  I want to create a car sale purchase system in PHP and SQL database. I want this project simple not complex and complete responsive, mobile responsive. URLs must be SEO friendly. And database proper indexing, fast loading. I want, so please write a prompt for this project for me. Also write the file folder structure with the prompt. Don't make the prompt too much long. Make it short and all the things of hostel management system must cover in it
+
+2.
+```text
+car-sale-purchase/
+│
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   └── images/
+│
+├── config/
+│   ├── database.php
+│   └── config.php
+│
+├── includes/
+│   ├── header.php
+│   ├── sidebar.php
+│   ├── navbar.php
+│   ├── footer.php
+│   ├── auth.php
+│   └── functions.php
+│
+├── uploads/
+│   └── cars/
+│
+├── pages/
+│   ├── dashboard.php
+│   ├── cars/
+│   │   ├── index.php
+│   │   ├── add.php
+│   │   ├── edit.php
+│   │   └── view.php
+│   │
+│   ├── purchases/
+│   │   ├── index.php
+│   │   ├── add.php
+│   │   └── view.php
+│   │
+│   ├── sales/
+│   │   ├── index.php
+│   │   ├── add.php
+│   │   └── view.php
+│   │
+│   ├── customers/
+│   │   ├── index.php
+│   │   ├── add.php
+│   │   └── edit.php
+│   │
+│   ├── reports/
+│   │   ├── sales.php
+│   │   ├── purchases.php
+│   │   └── profit-loss.php
+│   │
+│   └── settings.php
+│
+├── auth/
+│   ├── login.php
+│   └── logout.php
+│
+├── database/
+│   └── car_management.sql
+│
+├── .htaccess
+├── index.php
+└── README.md According to this file folder structure, write a script to create all folders with empty file. Don't skip any file. And one main folder and all folders and subfolders and files inside it. So write a PHP script
+```
+
+deepseek:
+3. 
+car-sale-purchase/
+│
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   └── images/
+│
+├── config/
+│   ├── database.php
+│   └── config.php
+│
+├── includes/
+│   ├── header.php
+│   ├── sidebar.php
+│   ├── navbar.php
+│   ├── footer.php
+│   ├── auth.php
+│   └── functions.php
+│
+├── uploads/
+│   └── cars/
+│
+├── pages/
+│   ├── dashboard.php
+│   ├── cars/
+│   │   ├── index.php
+│   │   ├── add.php
+│   │   ├── edit.php
+│   │   └── view.php
+│   │
+│   ├── purchases/
+│   │   ├── index.php
+│   │   ├── add.php
+│   │   └── view.php
+│   │
+│   ├── sales/
+│   │   ├── index.php
+│   │   ├── add.php
+│   │   └── view.php
+│   │
+│   ├── customers/
+│   │   ├── index.php
+│   │   ├── add.php
+│   │   └── edit.php
+│   │
+│   ├── reports/
+│   │   ├── sales.php
+│   │   ├── purchases.php
+│   │   └── profit-loss.php
+│   │
+│   └── settings.php
+│
+├── auth/
+│   ├── login.php
+│   └── logout.php
+│
+├── database/
+│   └── car_management.sql
+│
+├── .htaccess
+├── index.php
+└── README.md
+
+gimme the code of all files. start with tht sql file. mention the name of file above the code of each file.
+
+4. password hash we updated in xampp...phpMyAdmin:
+$2y$10$FOZKiQqwt.R8hsLLGZZL9er8MvzJEr7nN1DPUXlf6d2/D03hBsjd.
+ this was for "hospital123"
