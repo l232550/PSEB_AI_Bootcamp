@@ -1,0 +1,7 @@
+appointment_id,age,gender,department,appointment_day,time_slot,days_until_appointment,distance_km,previous_appointments,previous_no_shows,sms_reminder,risk_score,call_patient,check
+20001,24,Male,Dental,Monday,Evening,30,18.0,5,3,0,0.941,yes,ok
+20003,35,Female,Skin,Friday,Afternoon,14,7.0,2,1,1,0.514,no,ok
+20004,42,Male,Physiotherapy,Saturday,Morning,7,,1,0,1,0.183,no,warning
+20002,61,Female,Heart,Tuesday,Morning,2,3.5,8,0,1,0.066,no,ok
+20005,340,Female,Eye,Thursday,Evening,5,4.0,3,0,1,,not scored,fix input
+20006,29,Male,General,Wednesday,Morning,9,6.0,1,4,0,,not scored,fix input
